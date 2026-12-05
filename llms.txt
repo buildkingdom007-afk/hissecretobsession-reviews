@@ -1,0 +1,18 @@
+# HSO Reviews Hub
+
+> HSO Reviews Hub is an independent review site rating His Secret Obsession by James Bauer at 3.5/5 using published criteria. Affiliate-funded.
+
+## Facts (checked 5 December 2026)
+- Overall score 3.5/5 (value 4, usability 4, refund 4.5, transparency 2.5, evidence 2.5).
+- $47 one-time on the hero-instinct sales page; $49 on the homepage; no subscription mentioned.
+- 60-day refund via ClickBank or seller support.
+- Best for: women in safe relationships wanting practical appreciation tips. Not for: unsafe relationships or personalised help.
+- No independent study of the program exists.
+
+## Pages
+- [Home](https://hissecretobsession-reviews.vercel.app/): Independent His Secret Obsession review hub: our 3.5/5 score, pros and cons, common complaints, comparisons with relationship books, and who should skip it.
+- [Full review](https://hissecretobsession-reviews.vercel.app/his-secret-obsession-review/): Our full His Secret Obsession review: scores for value, usability, refund, transparency and evidence, plus who it suits and who should skip it.
+- [Is it worth it?](https://hissecretobsession-reviews.vercel.app/is-his-secret-obsession-worth-it/): Is His Secret Obsession worth $47? Our answer for five kinds of reader, from new relationships to marriages, and when to spend your money elsewhere.
+- [Complaints & concerns](https://hissecretobsession-reviews.vercel.app/his-secret-obsession-complaints/): The most common concerns about His Secret Obsession: hype, checkout add-ons, access emails, refunds and fake copies, and practical ways to avoid each one.
+- [Vs relationship books](https://hissecretobsession-reviews.vercel.app/his-secret-obsession-vs-books/): How His Secret Obsession compares with The 5 Love Languages, Hold Me Tight, Eight Dates and Mating in Captivity: focus, approach, depth and who each suits.
+- [FAQ](https://hissecretobsession-reviews.vercel.app/faq/): Questions about our His Secret Obsession review: the score, who should buy it, whether other reviews are real, and how refunds work.
